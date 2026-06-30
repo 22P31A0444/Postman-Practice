@@ -1,0 +1,239 @@
+{
+  "info": {
+    "_postman_id": "595466b7-3f06-42f8-8fd2-f7e70fb95438",
+    "name": "Variables(collection)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56022790",
+    "_collection_link": "https://go.postman.co/collection/56022790-595466b7-3f06-42f8-8fd2-f7e70fb95438?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "//Local Variables\r",
+              "pm.variables.set(\"url_local\",\"https://jsonplaceholder.typicode.com\");\r",
+              "\r",
+              "//Global variables\r",
+              "\r",
+              "pm.globals.set(\"userid_global\",\"2\");\r",
+              "\r",
+              "//Environment variables\r",
+              "pm.environment.set(\"url_qa_env\",\"2\");\r",
+              "\r",
+              "\r",
+              "//collection variables\r",
+              "pm.collectionVariables.set(\"userid_collect\",\"2\");"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "console.log(pm.globals.get(\"userid_global\"));\r",
+              "console.log(pm.environment.unset(\"url_qa_env\"));\r",
+              "\r",
+              "\r",
+              "//Global variables\r",
+              "\r",
+              "pm.globals.unset(\"userid_global\",\"2\");\r",
+              "\r",
+              "//Environment variables\r",
+              "pm.environment.unset(\"url_qa_env\");\r",
+              "\r",
+              "\r",
+              "//collection variables\r",
+              "pm.collectionVariables.set(\"userid_collect\");"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url_local}}/users?id={{userid_collect}}",
+          "host": [
+            "{{url_local}}"
+          ],
+          "path": [
+            "users"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "{{userid_collect}}"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "post request",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "//Local Variables\r",
+              "pm.variables.set(\"url_local1\",\"https://jsonplaceholder.typicode.com\");\r",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": 1,\r\n  \"title\": \"Updated Title\",\r\n  \"body\": \"Updated Body\",\r\n  \"userId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url_local1}}/users/{{userid_collect}}",
+          "host": [
+            "{{url_local1}}"
+          ],
+          "path": [
+            "users",
+            "{{userid_collect}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete request",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{url_gotit}}/posts/1",
+          "host": [
+            "{{url_gotit}}"
+          ],
+          "path": [
+            "posts",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Post request",
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "exec": [
+              "//Local Variables\r",
+              "pm.variables.set(\"url_local\",\"https://jsonplaceholder.typicode.com\");\r",
+              "\r",
+              "//Global variables\r",
+              "\r",
+              "pm.globals.set(\"userid_global\",\"2\");\r",
+              "\r",
+              "//Environment variables\r",
+              "pm.environment.set(\"url_qa_env\",\"2\");"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url_local}}/users?id={{url_qa_env}}",
+          "host": [
+            "{{url_local}}"
+          ],
+          "path": [
+            "users"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "{{url_qa_env}}"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "url_collect",
+      "value": ""
+    },
+    {
+      "key": "userid_collect",
+      "value": ""
+    }
+  ]
+}

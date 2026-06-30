@@ -1,0 +1,91 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Divya",
+      "location": "Hyderabad"
+    },
+    {
+      "id": "2",
+      "name": "Ravi",
+      "location": "Sankhavaram",
+      "phone": "9876543211",
+      "courses": [
+        "Java",
+        "Selenium",
+        "python"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Kiran",
+      "location": "Visakhapatnam",
+      "phone": "9876543213",
+      "courses": [
+        "Manual Testing",
+        "Appium"
+      ]
+    },
+    {
+      "name": "Suresh",
+      "location": "Rajahmundry",
+      "phone": "9876543214",
+      "courses": [
+        "Postman",
+        "API Testing"
+      ],
+      "id": "M2nrkq_Z-ZI"
+    },
+    {
+      "name": "Suresh",
+      "location": "Rajahmundry",
+      "phone": "9876543214",
+      "courses": [
+        "Postman",
+        "API Testing"
+      ],
+      "id": "M9c5D5YjKVQ"
+    },
+    {
+      "name": "Suresh",
+      "location": "Rajahmundry",
+      "phone": "9876543214",
+      "courses": [
+        "Postman",
+        "API Testing"
+      ],
+      "id": "u8XVh6lLCzU"
+    },
+    {
+      "name": "Suresh",
+      "location": "Rajahmundry",
+      "phone": "9876543214",
+      "courses": [
+        "Postman",
+        "API Testing"
+      ],
+      "id": "v2D_qAjSnmQ"
+    },
+    {
+      "name": "Suresh",
+      "location": "Rajahmundry",
+      "phone": "9876543214",
+      "courses": [
+        "Postman",
+        "API Testing"
+      ],
+      "id": "uCmGSnokDa8"
+    },
+    {
+      "name": "Suresh",
+      "location": "Rajahmundry",
+      "phone": "9876543214",
+      "courses": [
+        "Postman",
+        "API Testing"
+      ],
+      "id": "EIuNYTpt6W0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

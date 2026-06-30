@@ -1,0 +1,113 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Ramesh",
+      "department": "QA",
+      "salary": "40000",
+      "location": "Hyderabad",
+      "phone": "9876543210",
+      "skills": [
+        "Manual Testing",
+        "Postman"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Suresh",
+      "department": "Development",
+      "salary": "50000",
+      "location": "Bangalore",
+      "phone": "9876543211",
+      "skills": [
+        "Java",
+        "Spring Boot"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Kiran",
+      "department": "DevOps",
+      "salary": "55000",
+      "location": "Chennai",
+      "phone": "9876543213",
+      "skills": [
+        "Docker",
+        "Jenkins"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Anjali",
+      "department": "HR",
+      "salary": "35000",
+      "location": "Pune",
+      "phone": "9876543214",
+      "skills": [
+        "Recruitment",
+        "Communication"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Rahul",
+      "department": "QA",
+      "salary": "42000",
+      "location": "Hyderabad",
+      "phone": "9876543215",
+      "skills": [
+        "Appium",
+        "Postman"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Raaghavi",
+      "department": "Development",
+      "salary": "60000",
+      "location": "Mumbai",
+      "phone": "9876543216",
+      "skills": [
+        "React",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Arjun",
+      "department": "Support",
+      "salary": "30000",
+      "location": "Kolkata",
+      "phone": "9876543217",
+      "skills": [
+        "Customer Support",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Chandini",
+      "department": "QA",
+      "salary": "38000",
+      "location": "Amalapuram",
+      "phone": "9876543218",
+      "skills": [
+        "Postman",
+        "API Testing"
+      ],
+      "id": "IauWcXn3btE"
+    },
+    {
+      "name": "Chandini",
+      "department": "QA",
+      "salary": "38000",
+      "location": "Amalapuram",
+      "phone": "9876543218",
+      "skills": [
+        "Postman",
+        "API Testing"
+      ],
+      "id": "X1ZhUhJ0T_A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
